@@ -1,4 +1,3 @@
-import { basePath } from "@/next.config";
 import { auth } from "@/shared/firebase/firebaseapi";
 import Link from "next/link";
 import { useRouter } from "next/router";
@@ -91,16 +90,12 @@ const Firebaselogin = () => {
               <div className="my-[2.5rem] flex justify-center">
                 <Link href="/components/dashboards/crm/">
                   <img
-                    src={`${
-                      process.env.NODE_ENV === "production" ? basePath : ""
-                    }/assets/images/brand-logos/desktop-logo.png`}
+                    src="/assets/images/brand-logos/desktop-logo.png"
                     alt="logo"
                     className="desktop-logo"
                   />
                   <img
-                    src={`${
-                      process.env.NODE_ENV === "production" ? basePath : ""
-                    }/assets/images/brand-logos/desktop-dark.png`}
+                    src="/assets/images/brand-logos/desktop-dark.png"
                     alt="logo"
                     className="desktop-dark"
                   />
@@ -121,9 +116,7 @@ const Firebaselogin = () => {
                       aria-controls="pills-with-brand-color-01"
                     >
                       <img
-                        src={`${
-                          process.env.NODE_ENV === "production" ? basePath : ""
-                        }/assets/images/brand-logos/nextjs.png`}
+                        src="/assets/images/brand-logos/nextjs.png"
                         alt="user-img"
                         className="avatar avatar-sm w-6 h-6 rounded-full ring-0"
                       />
@@ -136,9 +129,7 @@ const Firebaselogin = () => {
                       aria-controls="pills-with-brand-color-02"
                     >
                       <img
-                        src={`${
-                          process.env.NODE_ENV === "production" ? basePath : ""
-                        }/assets/images/brand-logos/firbase.png`}
+                        src="/assets/images/brand-logos/firbase.png"
                         alt="user-img"
                         className="avatar avatar-sm w-6 h-6 rounded-full ring-0"
                       />

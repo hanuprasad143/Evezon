@@ -4,7 +4,7 @@ import MenuItems from "./nav";
 import { ThemeChanger } from "../../redux/action";
 import { useRouter } from "next/router";
 import Link from "next/link";
-import { basePath } from "@/next.config";
+
 import store from "@/shared/redux/store";
 import SimpleBar from "simplebar-react";
 
@@ -536,44 +536,32 @@ const Sidebar = ({ local_varaiable, ThemeChanger }) => {
         <div className="main-sidebar-header">
           <Link href="/components/dashboards/crm/" className="header-logo">
             <img
-              src={`${
-                process.env.NODE_ENV === "production" ? basePath : ""
-              }/assets/images/brand-logos/evezonbgremoved.png`}
+              src="/assets/images/brand-logos/evezonbgremoved.png"
               alt="logo"
               className="main-logo desktop-logo"
             />
             <img
-              src={`${
-                process.env.NODE_ENV === "production" ? basePath : ""
-              }/assets/images/brand-logos/evezonbgremoved.png`}
+              src="/assets/images/brand-logos/evezonbgremoved.png"
               alt="logo"
               className="main-logo toggle-logo"
             />
             <img
-              src={`${
-                process.env.NODE_ENV === "production" ? basePath : ""
-              }/assets/images/brand-logos/evezonbgremoved.png`}
+              src="/assets/images/brand-logos/evezonbgremoved.png"
               alt="logo"
               className="main-logo desktop-dark"
             />
             <img
-              src={`${
-                process.env.NODE_ENV === "production" ? basePath : ""
-              }/assets/images/brand-logos/evezonbgremoved.png`}
+              src="/assets/images/brand-logos/evezonbgremoved.png"
               alt="logo"
               className="main-logo toggle-dark"
             />
             <img
-              src={`${
-                process.env.NODE_ENV === "production" ? basePath : ""
-              }/assets/images/brand-logos/evezonbgremoved.png`}
+              src="/assets/images/brand-logos/evezonbgremoved.png"
               alt="logo"
               className="main-logo desktop-white"
             />
             <img
-              src={`${
-                process.env.NODE_ENV === "production" ? basePath : ""
-              }/assets/images/brand-logos/evezonbgremoved.png`}
+              src="/assets/images/brand-logos/evezonbgremoved.png"
               alt="logo"
               className="main-logo toggle-white"
             />
