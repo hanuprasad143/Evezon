@@ -4,7 +4,7 @@ import { ThemeChanger } from "../../redux/action";
 import { connect } from 'react-redux';
 import store from '@/shared/redux/store';
 import Modalsearch from '../modal-search/modalsearch';
-import { basePath } from '@/next.config';
+
 
 const Header = ({ local_varaiable, ThemeChanger }) => {
   
@@ -425,12 +425,12 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
               <div className="header-element">
                 <div className="horizontal-logo">
                   <Link href="/components/dashboards/crm/" className="header-logo">
-                    <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/brand-logos/desktop-logo.png`} alt="logo" className="desktop-logo" />
-                    <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/brand-logos/toggle-logo.png`} alt="logo" className="toggle-logo" />
-                    <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/brand-logos/desktop-dark.png`} alt="logo" className="desktop-dark" />
-                    <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/brand-logos/toggle-dark.png`} alt="logo" className="toggle-dark" />
-                    <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/brand-logos/desktop-white.png`} alt="logo" className="desktop-white" />
-                    <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/brand-logos/toggle-white.png`} alt="logo" className="toggle-white" />
+                    <img src={`/assets/images/brand-logos/desktop-logo.png`} alt="logo" className="desktop-logo" />
+                    <img src={`/assets/images/brand-logos/toggle-logo.png`} alt="logo" className="toggle-logo" />
+                    <img src={`/assets/images/brand-logos/desktop-dark.png`} alt="logo" className="desktop-dark" />
+                    <img src={`/assets/images/brand-logos/toggle-dark.png`} alt="logo" className="toggle-dark" />
+                    <img src={`/assets/images/brand-logos/desktop-white.png`} alt="logo" className="desktop-white" />
+                    <img src={`/assets/images/brand-logos/toggle-white.png`} alt="logo" className="toggle-white" />
                   </Link>
                 </div>
               </div>
@@ -452,7 +452,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
               <div className="header-element py-[1rem] md:px-[0.65rem] px-2  header-country hs-dropdown ti-dropdown  hidden sm:block [--placement:bottom-left]">
                 <button id="dropdown-flag" type="button"
                   className="hs-dropdown-toggle ti-dropdown-toggle !p-0 flex-shrink-0  !border-0 !rounded-full !shadow-none">
-                  <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/flags/us_flag.jpg`} alt="flag-img" className="h-[1.25rem] w-[1.25rem] rounded-full" />
+                  <img src={`/assets/images/flags/us_flag.jpg`} alt="flag-img" className="h-[1.25rem] w-[1.25rem] rounded-full" />
                 </button>
 
                 <div className="hs-dropdown-menu ti-dropdown-menu min-w-[10rem] hidden !-mt-3" aria-labelledby="dropdown-flag">
@@ -461,7 +461,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
                       <div className="ti-dropdown-item !p-[0.65rem] ">
                         <div className="flex items-center space-x-2 rtl:space-x-reverse w-full">
                           <div className="h-[1.375rem] flex items-center w-[1.375rem] rounded-full">
-                            <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/flags/us_flag.jpg`} alt="flag-img"
+                            <img src={`/assets/images/flags/us_flag.jpg`} alt="flag-img"
                               className="h-[1rem] w-[1rem] rounded-full" />
                           </div>
                           <div>
@@ -474,7 +474,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
                       <div className="ti-dropdown-item !p-[0.65rem]">
                         <div className="flex items-center space-x-2 rtl:space-x-reverse w-full">
                           <div className="h-[1.375rem] w-[1.375rem] flex items-center rounded-full">
-                            <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/flags/spain_flag.jpg`} alt="flag-img"
+                            <img src={`/assets/images/flags/spain_flag.jpg`} alt="flag-img"
                               className="h-[1rem] w-[1rem] rounded-full" />
                           </div>
                           <div>
@@ -487,7 +487,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
                       <div className="ti-dropdown-item !p-[0.65rem]">
                         <div className="flex items-center space-x-2 rtl:space-x-reverse w-full">
                           <div className="h-[1.375rem] w-[1.375rem] flex items-center rounded-full">
-                            <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/flags/french_flag.jpg`} alt="flag-img"
+                            <img src={`/assets/images/flags/french_flag.jpg`} alt="flag-img"
                               className="h-[1rem] w-[1rem] rounded-full" />
                           </div>
                           <div>
@@ -500,7 +500,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
                       <div className="ti-dropdown-item !p-[0.65rem]">
                         <div className="flex items-center space-x-2 rtl:space-x-reverse w-full">
                           <div className="h-[1.375rem] w-[1.375rem] flex items-center rounded-full">
-                            <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/flags/germany_flag.jpg`} alt="flag-img"
+                            <img src={`/assets/images/flags/germany_flag.jpg`} alt="flag-img"
                               className="h-[1rem] w-[1rem] rounded-full" />
                           </div>
                           <div>
@@ -513,7 +513,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
                       <div className="ti-dropdown-item !p-[0.65rem]">
                         <div className="flex items-center space-x-2 rtl:space-x-reverse w-full">
                           <div className="h-[1.375rem] w-[1.375rem] flex items-center rounded-full">
-                            <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/flags/italy_flag.jpg`} alt="flag-img"
+                            <img src={`/assets/images/flags/italy_flag.jpg`} alt="flag-img"
                               className="h-[1rem] w-[1rem] rounded-full" />
                           </div>
                           <div>
@@ -526,7 +526,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
                       <div className="ti-dropdown-item !p-[0.65rem]">
                         <div className="flex items-center space-x-2 rtl:space-x-reverse w-full">
                           <div className="h-[1.375rem] w-[1.375rem] flex items-center  rounded-sm">
-                            <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/flags/russia_flag.jpg`} alt="flag-img"
+                            <img src={`/assets/images/flags/russia_flag.jpg`} alt="flag-img"
                               className="h-[1rem] w-[1rem] rounded-full" />
                           </div>
                           <div>
@@ -583,7 +583,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
                       <li className={`ti-dropdown-item border-b dark:border-defaultborder/10 border-defaultborder ${idx.class}`} key={Math.random()}>
                         <div className="flex items-start cart-dropdown-item"> 
 
-                          <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}${idx.src}`} alt="img"
+                          <img src={`${idx.src}`} alt="img"
                             className="!h-[1.75rem] !w-[1.75rem] leading-[1.75rem] text-[0.65rem] rounded-[50%] br-5 me-3" />
 
                           <div className="grow">
@@ -718,7 +718,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
                       <div className="">
                         <Link href="#!" className="p-4 items-center related-app block text-center rounded-sm hover:bg-gray-50 dark:hover:bg-black/20">
                           <div>
-                            <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/apps/figma.png`} alt="figma"
+                            <img src={`/assets/images/apps/figma.png`} alt="figma"
                               className="avatar-img !h-[1.75rem] !w-[1.75rem] text-2xl avatar text-primary flex justify-center items-center mx-auto" />
                             <div className="text-[0.75rem] text-defaulttextcolor dark:text-[#8c9097] dark:text-white/50">Farmers(100)</div>
                           </div>
@@ -727,7 +727,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
 
                       <div className="">
                         <Link href="#!" className="p-4 items-center related-app block text-center rounded-sm hover:bg-gray-50 dark:hover:bg-black/20">
-                          <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/apps/microsoft-powerpoint.png`} alt="miscrosoft"
+                          <img src={`/assets/images/apps/microsoft-powerpoint.png`} alt="miscrosoft"
                             className="leading-[1.75] text-2xl !h-[1.75rem] !w-[1.75rem] align-middle flex justify-center mx-auto" />
                           <div className="text-[0.75rem] text-defaulttextcolor dark:text-[#8c9097] dark:text-white/50">Pack House Managers(5)</div>
                         </Link>
@@ -735,7 +735,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
 
                       <div className="">
                         <Link href="#!" className="p-4 items-center related-app block text-center rounded-sm hover:bg-gray-50 dark:hover:bg-black/20">
-                          <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/apps/microsoft-word.png`} alt="miscrodoftword"
+                          <img src={`/assets/images/apps/microsoft-word.png`} alt="miscrodoftword"
                             className="leading-none
                          text-2xl !h-[1.75rem] !w-[1.75rem] align-middle flex justify-center mx-auto"/>
                           <div className="text-[0.75rem] text-defaulttextcolor dark:text-[#8c9097] dark:text-white/50">Field Officer(5)</div>
@@ -744,7 +744,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
 
                       <div className="">
                         <Link href="#!" className="p-4 items-center related-app block text-center rounded-sm hover:bg-gray-50 dark:hover:bg-black/20">
-                          <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/apps/calender.png`} alt="calander"
+                          <img src={`/assets/images/apps/calender.png`} alt="calander"
                             className="leading-none text-2xl !h-[1.75rem] !w-[1.75rem] align-middle flex justify-center mx-auto" />
                           <div className="text-[0.75rem] text-defaulttextcolor dark:text-[#8c9097] dark:text-white/50">Marketing Officer(5)</div>
                         </Link>
@@ -752,7 +752,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
 
                       <div className="">
                         <Link href="#!" className="p-4 items-center related-app block text-center rounded-sm hover:bg-gray-50 dark:hover:bg-black/20">
-                          <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/apps/sketch.png`} alt="apps"
+                          <img src={`/assets/images/apps/sketch.png`} alt="apps"
                             className="leading-none text-2xl !h-[1.75rem] !w-[1.75rem] align-middle flex justify-center mx-auto" />
                           <div className="text-[0.75rem] text-defaulttextcolor dark:text-[#8c9097] dark:text-white/50">Warehouse Manager(5)</div>
                         </Link>
@@ -760,7 +760,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
 
                       <div className="">
                         <Link href="#!" className="p-4 items-center related-app block text-center rounded-sm hover:bg-gray-50 dark:hover:bg-black/20">
-                          <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/apps/google-docs.png`} alt="docs"
+                          <img src={`/assets/images/apps/google-docs.png`} alt="docs"
                             className="leading-none text-2xl !h-[1.75rem] !w-[1.75rem] align-middle flex justify-center mx-auto" />
                           <div className="text-[0.75rem] text-defaulttextcolor dark:text-[#8c9097] dark:text-white/50">Warehouse Employees(5)</div>
                         </Link>
@@ -768,7 +768,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
 
                       <div className="">
                         <Link href="#!" className="p-4 items-center related-app block text-center rounded-sm hover:bg-gray-50 dark:hover:bg-black/20">
-                          <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/apps/google.png`} alt="google"
+                          <img src={`/assets/images/apps/google.png`} alt="google"
                             className="leading-none text-2xl !h-[1.75rem] !w-[1.75rem] align-middle flex justify-center mx-auto" />
                           <div className="text-[0.75rem] text-defaulttextcolor dark:text-[#8c9097] dark:text-white/50">Cold Storage Manager(5)</div>
                         </Link>
@@ -776,7 +776,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
 
                       <div className="">
                         <Link href="#!" className="p-4 items-center related-app block text-center rounded-sm hover:bg-gray-50 dark:hover:bg-black/20">
-                          <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/apps/translate.png`} alt="translate"
+                          <img src={`/assets/images/apps/translate.png`} alt="translate"
                             className="leading-none text-2xl !h-[1.75rem] !w-[1.75rem] align-middle flex justify-center mx-auto" />
                           <div className="text-[0.75rem] text-defaulttextcolor dark:text-[#8c9097] dark:text-white/50">Cold Storage Officer(5)</div>
                         </Link>
@@ -784,7 +784,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
 
                       <div className="">
                         <Link href="#!" className="p-4 items-center related-app block text-center rounded-sm hover:bg-gray-50 dark:hover:bg-black/20">
-                          <img src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/apps/google-sheets.png`} alt="sheets"
+                          <img src={`/assets/images/apps/google-sheets.png`} alt="sheets"
                             className="leading-none text-2xl !h-[1.75rem] !w-[1.75rem] align-middle flex justify-center mx-auto" />
                           <div className="text-[0.75rem] text-defaulttextcolor dark:text-[#8c9097] dark:text-white/50">Others</div>
                         </Link>
@@ -817,7 +817,7 @@ const data5=  <span className="font-[600] py-[0.25rem] px-[0.45rem] rounded-[0.2
 
                 <button id="dropdown-profile" type="button"
                   className="hs-dropdown-toggle ti-dropdown-toggle !gap-2 !p-0 flex-shrink-0 sm:me-2 me-0 !rounded-full !shadow-none text-xs align-middle !border-0 !shadow-transparent ">
-                  <img className="inline-block rounded-full " src={`${process.env.NODE_ENV === "production" ? basePath : ""}/assets/images/faces/yash.png`} width="32" height="32" alt="Image Description" />
+                  <img className="inline-block rounded-full " src={`/assets/images/faces/yash.png`} width="32" height="32" alt="Image Description" />
                 </button>
                 <div className="md:block hidden dropdown-profile">
                   <p className="font-semibold mb-0 leading-none text-[#536485] text-[0.813rem] ">Dr. J Yashwanth</p>
