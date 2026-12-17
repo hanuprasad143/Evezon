@@ -776,7 +776,7 @@ const Crm = () => {
                     Non-Organic
                   </span>
                   <div>
-                    <span className="text-[1rem]  font-semibold">75,000</span>
+                    <span className="text-[1rem]  font-semibold">86,000</span>
                   </div>
                 </div>
               </div>
