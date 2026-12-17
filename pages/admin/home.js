@@ -126,7 +126,7 @@ const Crm = () => {
                     <div>
                       <p className="text-[#8c9097] dark:text-white/50 text-[0.813rem] mb-0"></p>
                       <h4 className="font-semibold  text-[1.5rem] !mb-2 ">
-                        4,42,000{" "}
+                        2,60,000{" "}
                         <span className="text-[#8c9097] dark:text-white/50 text-[0.813rem] mb-0">
                           Tons
                         </span>
@@ -214,7 +214,7 @@ const Crm = () => {
                     <div>
                       <p className="text-[#8c9097] dark:text-white/50 text-[0.813rem] mb-0"></p>
                       <h4 className="font-semibold text-[1.5rem] !mb-2 ">
-                        Rs.25,83,75,687
+                        Rs.32,88,40,605
                       </h4>
                     </div>
                     <div id="crm-total-revenue">
@@ -305,7 +305,7 @@ const Crm = () => {
                         {" "}
                       </p>
                       <h4 className="font-semibold text-[1.5rem] !mb-2 ">
-                        12,000
+                        15,000
                       </h4>
                     </div>
                     <div id="crm-conversion-ratio">
@@ -523,7 +523,7 @@ const Crm = () => {
                     Enrolled
                   </span>
                   <div>
-                    <span className="text-[1rem]  font-semibold">12,000</span>
+                    <span className="text-[1rem]  font-semibold">15,0000</span>
                   </div>
                 </div>
               </div>
@@ -534,7 +534,7 @@ const Crm = () => {
                     Registered
                   </span>
                   <div>
-                    <span className="text-[1rem]  font-semibold">1,340</span>
+                    <span className="text-[1rem]  font-semibold">2,264</span>
                   </div>
                 </div>
               </div>
@@ -628,7 +628,7 @@ const Crm = () => {
                 <SourcedataFieldOfficers />
                 <div className="lead-source-value ">
                   <span className="block text-[0.875rem] ">Total</span>
-                  <span className="block text-[1.5625rem] font-bold">21</span>
+                  <span className="block text-[1.5625rem] font-bold">22</span>
                 </div>
               </div>
             </div>
@@ -649,7 +649,7 @@ const Crm = () => {
                     Registered
                   </span>
                   <div>
-                    <span className="text-[1rem]  font-semibold">11</span>
+                    <span className="text-[1rem]  font-semibold">12</span>
                   </div>
                 </div>
               </div>
@@ -743,7 +743,7 @@ const Crm = () => {
                 <SourcedataAcres />
                 <div className="lead-source-value ">
                   <span className="block text-[0.875rem] ">Total</span>
-                  <span className="block text-[1.5625rem] font-bold">75,000</span>
+                  <span className="block text-[1.5625rem] font-bold">86,000</span>
                 </div>
               </div>
             </div>
@@ -754,7 +754,7 @@ const Crm = () => {
                     Organic
                   </span>
                   <div>
-                    <span className="text-[1rem]  font-semibold">9,525</span>
+                    <span className="text-[1rem]  font-semibold">0</span>
                   </div>
                 </div>
               </div>
@@ -765,7 +765,7 @@ const Crm = () => {
                     Residue Free
                   </span>
                   <div>
-                    <span className="text-[1rem]  font-semibold">8,550</span>
+                    <span className="text-[1rem]  font-semibold">0</span>
                   </div>
                 </div>
               </div>
@@ -776,7 +776,7 @@ const Crm = () => {
                     Non-Organic
                   </span>
                   <div>
-                    <span className="text-[1rem]  font-semibold">56,925</span>
+                    <span className="text-[1rem]  font-semibold">75,000</span>
                   </div>
                 </div>
               </div>
