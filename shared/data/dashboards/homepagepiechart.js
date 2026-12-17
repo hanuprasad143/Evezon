@@ -12,7 +12,7 @@ export class SourcedataFarmers extends Component {
         super(props);
 
         this.state = {
-            series: [12000, 1340],
+            series: [15000, 2264],
             options: {
 
                   labels: ["Enrolled","Registered"],
@@ -164,7 +164,7 @@ export class SourcedataFieldOfficers extends Component {
         super(props);
 
         this.state = {
-            series: [10, 11],
+            series: [10, 12],
             options: {
 
                 labels: ["Enrolled","Registered"],
@@ -241,7 +241,7 @@ export class SourcedataAcres extends Component {
         super(props);
 
         this.state = {
-            series: [12.7, 11.4, 75.9],
+            series: [0, 0, 86.00],
             options: {
 
                  labels: ["Organic","Residue Free","Non-Organic"],
