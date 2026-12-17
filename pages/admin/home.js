@@ -512,7 +512,7 @@ const Crm = () => {
                 <SourcedataFarmers />
                 <div className="lead-source-value ">
                   <span className="block text-[0.875rem] ">Total</span>
-                  <span className="block text-[1.5625rem] font-bold">13,340</span>
+                  <span className="block text-[1.5625rem] font-bold">17,264</span>
                 </div>
               </div>
             </div>
