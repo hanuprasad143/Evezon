@@ -523,7 +523,7 @@ const Crm = () => {
                     Enrolled
                   </span>
                   <div>
-                    <span className="text-[1rem]  font-semibold">15,0000</span>
+                    <span className="text-[1rem]  font-semibold">15,000</span>
                   </div>
                 </div>
               </div>
